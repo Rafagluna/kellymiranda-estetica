@@ -1,0 +1,5 @@
+.DS_Store
+.playwright-mcp/
+# versões antigas, não usadas pelo site
+img/kelly-consultorio.jpg
+img/kelly-retrato.jpg
